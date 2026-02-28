@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El auto de mis sueños</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🚘 El auto de mis sueños</h1>
+    <p>Una página web dedicada al vehículo que siempre he querido</p>
+</header>
+
+<nav aria-label="Navegación principal">
+    <ul class="nav">
+        <li><a href="#descripcion">Descripción</a></li>
+        <li><a href="#listas">Características</a></li>
+        <li><a href="#multimedia">Imagen</a></li>
+        <li><a href="#tabla">Ficha técnica</a></li>
+        <li><a href="#formulario">Formulario</a></li>
+    </ul>
+</nav>
+
+<main class="container">
+
+    <!-- TEXTO -->
+    <section class="card" id="descripcion">
+        <h2>1) Descripción del auto</h2>
+
+        <article>
+            <p>
+                El <strong>Audi RS6</strong> es el auto de mis sueños porque combina
+                <em>potencia</em>, <mark>lujo</mark> y <u>diseño deportivo</u>.
+            </p>
+
+            <p>
+                Es ideal tanto para ciudad como para carretera.
+                Su motor es impresionante y su interior es muy cómodo.
+            </p>
+
+            <blockquote>
+                “Un auto no solo te transporta, también refleja tu personalidad.”
+            </blockquote>
+
+            <details>
+                <summary>¿Por qué me gusta este auto?</summary>
+                <p>
+                    Porque tiene un motor V8, tecnología avanzada y un diseño elegante.
+                </p>
+            </details>
+        </article>
+    </section>
+
+    <!-- LISTAS -->
+    <section class="card" id="listas">
+        <h2>2) Características</h2>
+
+        <div class="grid">
+            <div>
+                <h3>Lo que más me gusta</h3>
+                <ul>
+                    <li>Diseño deportivo</li>
+                    <li>Alta velocidad</li>
+                    <li>Interior de lujo</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Usos ideales</h3>
+                <ol>
+                    <li>Viajes largos</li>
+                    <li>Uso diario</li>
+                    <li>Carretera</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- MULTIMEDIA -->
+    <section class="card" id="multimedia">
+        <h2>3) Imagen del auto</h2>
+
+        <figure>
+            <img src="https://www.elcarrocolombiano.com/wp-content/uploads/2021/12/20212812-PORTADA-Audi-RS-6-Avant.jpg"
+                 alt="Audi RS6"
+                 width="100%">
+            <figcaption>Audi RS6 – Auto de mis sueños</figcaption>
+        </figure>
+    </section>
+
+    <!-- TABLA -->
+    <section class="card" id="tabla">
+        <h2>4) Ficha técnica</h2>
+
+        <table border="1">
+            <caption>Especificaciones principales</caption>
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>Detalle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Motor</td>
+                    <td>V8 Biturbo</td>
+                </tr>
+                <tr>
+                    <td>Potencia</td>
+                    <td>600 HP</td>
+                </tr>
+                <tr>
+                    <td>Velocidad máxima</td>
+                    <td>250 km/h</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- FORMULARIO -->
+    <section class="card" id="formulario">
+        <h2>5) Formulario de opinión</h2>
+
+        <form>
+            <label>
+                Nombre:
+                <input type="text" placeholder="Tu nombre" required>
+            </label>
+
+            <label>
+                Correo:
+                <input type="email" placeholder="Tu correo" required>
+            </label>
+
+            <label>
+                ¿Te gusta este auto?
+                <select>
+                    <option>Mucho</option>
+                    <option>Normal</option>
+                    <option>Poco</option>
+                </select>
+            </label>
+
+            <label>
+                Comentarios:
+                <textarea rows="4"></textarea>
+            </label>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 - Página creada por Santiago Jojoa, Robert Delgado
+    </p>
+</footer>
+
+</body>
+</html>
